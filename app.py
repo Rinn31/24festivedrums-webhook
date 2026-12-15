@@ -4,8 +4,6 @@ from zoneinfo import ZoneInfo
 
 app = Flask(__name__)
 
-# Content adapted from the group's supplied 24 Festive Drums research notes.
-# Dates are approximate and may vary slightly by year.
 solar_terms = {
     'lichun': ('立春', 'Spring Commences', '3-5 February', 'Spring begins in the traditional Chinese calendar, and nature starts to awaken.'),
     'yushui': ('雨水', 'Rain Water', '18-20 February', 'Spring breezes arrive, ice and snow melt, and rainfall increases.'),
