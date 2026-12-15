@@ -21,7 +21,7 @@ def webhook():
         hour = datetime.now(ZoneInfo('Asia/Kuala_Lumpur')).hour
         greeting = 'Good morning' if hour < 12 else 'Good afternoon' if hour < 18 else 'Good evening'
         message = f"{greeting}! 🥁 I'm Yong Kang, your 24 Festive Drums learning assistant. What is your name?"
-    elif intent == 'Solar_Term_Details':
+    elif intent == 'Solar Term Details':
         key = str(params.get('solar_term') or '').strip().lower()
         if key in solar_terms:
             name, english, date, description = solar_terms[key]
